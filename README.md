@@ -1,17 +1,31 @@
-# 🔐 Login/Signup React App
+# Login / Signup UI
 
-A simple, modern login and signup interface built with **React** and **CSS**. This project helps beginners understand how to build reusable components and manage state using React Hooks.
+A responsive React authentication-form demonstration built with React Hooks and CSS.
 
----
+## Features
 
-## 🚀 Features
+- Switch between Login and Sign Up forms.
+- Controlled inputs with email, name, and password validation.
+- Show/hide password control.
+- Accessible labels, keyboard focus styles, and live form feedback.
+- Responsive layout for mobile and desktop.
 
-- 🔁 Toggle between **Login** and **Sign Up**
-- ✨ Modern UI with gradients and icons
-- 📦 Built using **React functional components** and `useState` hook
-- 🎯 Clean and responsive layout
+## Run locally
 
----
+```bash
+npm install
+npm start
+```
 
-Made with ❤️ by Vandana Sharma
+Open http://localhost:3000.
 
+## Tests and production build
+
+```bash
+npm test
+npm run build
+```
+
+## Security note
+
+This repository contains a **front-end form demo only**. It does not authenticate users, create accounts, store passwords, or send credentials to a server. A real application must integrate a trusted backend or identity provider, use HTTPS, hash passwords server-side with a suitable password-hashing algorithm, and implement session security.
